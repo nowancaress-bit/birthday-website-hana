@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f4d9df">
+<title>Happy Birthday, ma luvv hana ♡</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=DM+Sans:wght@400;500;600&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+:root{
+  --pink:#e8b8c3; --deep:#704e50; --cream:#fffaf5; --paper:#fffdf9;
+  --rose:#c98d9b; --soft:#f8e9e5; --gold:#b99a62;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0; background:
+  radial-gradient(circle at 15% 10%, #fff 0 2px, transparent 3px),
+  radial-gradient(circle at 85% 22%, #fff 0 2px, transparent 3px),
+  linear-gradient(135deg,#f8e9e5,#f5d9df 48%,#f9efe8);
+  background-size:90px 90px,120px 120px,auto;
+  color:var(--deep); font-family:"DM Sans",sans-serif; min-height:100vh;
+}
+button{font:inherit}
+.screen{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:28px 16px}
+.card{width:min(900px,100%);position:relative}
+.envelope{
+  position:relative; max-width:720px; margin:auto; cursor:pointer;
+  filter:drop-shadow(0 20px 30px rgba(105,65,70,.18));
+  transition:transform .35s ease;
+}
+.envelope:hover{transform:translateY(-5px)}
+.paper{
+  position:relative; min-height:430px; border-radius:18px; padding:44px 36px 85px;
+  background:linear-gradient(145deg,#fffdf9,#fff7f2);
+  border:1px solid rgba(150,100,100,.16); overflow:hidden;
+}
+.paper:before{content:"";position:absolute;inset:12px;border:1px dashed rgba(185,154,98,.28);border-radius:13px;pointer-events:none}
+.flap{
+  position:absolute;left:0;right:0;top:0;height:190px;z-index:3;
+  background:linear-gradient(145deg,#fff8f4,#f5dfe1);
+  clip-path:polygon(0 0,100% 0,50% 82%);
+  border-top-left-radius:18px;border-top-right-radius:18px;
+  transition:transform .8s cubic-bezier(.2,.8,.2,1), opacity .5s;
+  transform-origin:top center;
+}
+.seal{
+  position:absolute;z-index:4;left:50%;top:155px;transform:translateX(-50%);
+  width:58px;height:58px;border-radius:50%;display:grid;place-items:center;
+  background:#e5aeb9;border:4px solid #fff8f4;box-shadow:0 5px 14px #9b697033;
+  color:white;font-size:25px;transition:.5s;
+}
+.envelope.open .flap{transform:rotateX(180deg);opacity:.15}
+.envelope.open .seal{transform:translate(-50%,45px) scale(.75);opacity:0}
+.eyebrow{text-transform:uppercase;letter-spacing:4px;font-size:11px;text-align:center;margin-top:15px;color:#9e767b}
+h1{font-family:"Cormorant Garamond",serif;text-align:center;font-size:clamp(52px,10vw,92px);line-height:.8;margin:52px 0 4px;color:#705050}
+.script{font-family:Parisienne,cursive;text-align:center;font-size:clamp(38px,7vw,62px);color:#c88796}
+.name{text-align:center;font-family:"Cormorant Garamond",serif;font-size:30px;margin-top:22px}
+.tap{text-align:center;margin-top:26px;font-size:13px;letter-spacing:1px;color:#967377}
+.flower{position:absolute;font-size:25px;opacity:.75}
+.f1{left:28px;top:28px}.f2{right:28px;top:30px}.f3{left:30px;bottom:25px}.f4{right:28px;bottom:22px}
+.kitty{position:absolute;right:24px;bottom:20px;font-size:50px;transform:rotate(-5deg)}
+.baby-wrap{
+  position:absolute;right:55px;top:78px;width:155px;height:155px;border-radius:50%;
+  overflow:visible; z-index:2; transform:rotate(3deg);
+  border:7px solid #fff8f4;box-shadow:0 10px 25px #805c6028;
+}
+.baby-wrap img{width:100%;height:100%;object-fit:cover;border-radius:50%}
+.crown{position:absolute;left:50%;top:-28px;transform:translateX(-50%) rotate(-4deg);font-size:54px;filter:drop-shadow(0 3px 2px #76504a55)}
+@media(max-width:620px){
+ .paper{min-height:520px;padding:35px 20px 80px}
+ .baby-wrap{position:relative;right:auto;top:auto;margin:20px auto 0;width:125px;height:125px}
+ h1{margin-top:25px;font-size:58px}.script{font-size:44px}.name{font-size:26px}
+ .flap{height:165px}.seal{top:135px}
+}
+#letterSection{display:none;padding:70px 16px 90px}
+#letterSection.show{display:block;animation:fadeUp .8s ease}
+@keyframes fadeUp{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:none}}
+.letter{
+  width:min(760px,100%);margin:auto;background:var(--paper);border-radius:20px;padding:48px 30px;
+  box-shadow:0 20px 50px #77525722;border:1px solid #b98d9825;position:relative;
+}
+.letter h2{font-family:"Cormorant Garamond",serif;font-size:48px;text-align:center;margin:0 0 10px}
+.letter .sub{text-align:center;color:#a57b82;font-size:13px;letter-spacing:2px}
+.message-box{
+  min-height:250px;margin:35px 0;padding:26px;border-radius:14px;background:#fff8f4;
+  border-left:3px solid var(--pink);line-height:1.9;white-space:pre-wrap;
+}
+.edit-note{font-size:12px;color:#aa878b;text-align:center}
+.gallery{width:min(900px,100%);margin:65px auto 0}
+.gallery h2{text-align:center;font-family:"Cormorant Garamond",serif;font-size:46px;margin-bottom:28px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+.photo{background:#fff;padding:10px 10px 15px;box-shadow:0 10px 30px #79535b1a;border-radius:8px;transform:rotate(-1.2deg)}
+.photo:nth-child(2){transform:rotate(1.2deg)}
+.photo:nth-child(3){grid-column:1/-1;transform:rotate(-.5deg)}
+.photo img{width:100%;height:300px;object-fit:cover;border-radius:5px;display:block}
+.photo:nth-child(3) img{height:470px;object-position:center}
+.caption{text-align:center;font-family:"Cormorant Garamond",serif;font-size:21px;margin-top:10px}
+.music{
+ position:fixed;right:16px;bottom:16px;z-index:20;background:#fffaf7dd;backdrop-filter:blur(8px);
+ border:1px solid #c58e9a55;border-radius:50px;padding:10px 15px;box-shadow:0 8px 25px #6f4d5222;
+ display:flex;align-items:center;gap:8px;color:#765458;
+}
+.music button{border:0;background:#e7b5c0;color:white;width:38px;height:38px;border-radius:50%;cursor:pointer}
+audio{display:none}
+.footer{text-align:center;padding:50px 20px 70px;font-size:13px;color:#9b777b}
+.heart{position:fixed;pointer-events:none;animation:float 4s linear forwards;font-size:18px;z-index:30}
+@keyframes float{0%{transform:translateY(0) scale(.8);opacity:0}15%{opacity:1}100%{transform:translateY(-100vh) rotate(20deg);opacity:0}}
+</style>
+</head>
+<body>
+
+<section class="screen" id="home">
+  <div class="card">
+    <div class="envelope" id="envelope" onclick="openLetter()">
+      <div class="paper">
+        <span class="flower f1">✦</span><span class="flower f2">♡</span>
+        <span class="flower f3">✿</span><span class="flower f4">✧</span>
+        <div class="eyebrow">a little letter made with love</div>
+        <h1>Happy Birthday</h1>
+        <div class="script">ma luvv hana ♡</div>
+        <div class="baby-wrap">
+          <img src="images/baby-crop.jpg" alt="Baby Farahana">
+          <div class="crown">👑</div>
+        </div>
+        <div class="name">Nurul Farahana · 24</div>
+        <div class="tap">♡ tap the envelope to open ♡</div>
+        <div class="kitty">🐱</div>
+      </div>
+      <div class="flap"></div>
+      <div class="seal">🐾</div>
+    </div>
+  </div>
+</section>
+
+<section id="letterSection">
+  <div class="letter">
+    <div style="text-align:center;font-size:30px">🐱 ♡ 🐾</div>
+    <h2>For my Hana</h2>
+    <div class="sub">A LETTER FOR YOUR 24TH BIRTHDAY</div>
+    <div class="message-box" contenteditable="true" id="message">
+Tulis ucapan birthday kamu di sini...
+
+Contoh:
+Happy 24th birthday, Hana ♡
+
+[Your message goes here]
+
+— with love, from your favourite person ♡
+    </div>
+    <div class="edit-note">💌 Kamu boleh edit tulisan ini terus di website sebelum screenshot — atau ubah teks dalam fail index.html.</div>
+  </div>
+
+  <div class="gallery">
+    <h2>little pieces of us ♡</h2>
+    <div class="grid">
+      <div class="photo">
+        <img src="images/selfie.jpg" alt="A memory together">
+        <div class="caption">just us being us ♡</div>
+      </div>
+      <div class="photo">
+        <img src="images/memory.jpg" alt="A memory together">
+        <div class="caption">one of my favourite memories</div>
+      </div>
+      <div class="photo">
+        <img src="images/baby.jpg" alt="Baby memory">
+        <div class="caption">before I knew how precious this little human would become ♡</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer">
+    made specially for Nurul Farahana · 24 ♡<br>
+    <span>keep this little letter forever.</span>
+  </div>
+</section>
+
+<div class="music">
+  <span id="musicIcon">🎵</span>
+  <button onclick="toggleMusic()" id="musicBtn">▶</button>
+  <span style="font-size:12px">I Do Love You ♡</span>
+</div>
+<audio id="song" loop preload="none" src="song.mp3"></audio>
+
+<script>
+let opened=false;
+function openLetter(){
+  if(opened) return;
+  opened=true;
+  const song=document.getElementById('song');
+  const btn=document.getElementById('musicBtn');
+  song.play().then(()=>{ btn.textContent='❚❚'; }).catch(()=>{});
+  document.getElementById('envelope').classList.add('open');
+  setTimeout(()=>{
+    const sec=document.getElementById('letterSection');
+    sec.classList.add('show');
+    sec.scrollIntoView({behavior:'smooth', block:'start'});
+    burstHearts();
+  },700);
+}
+function burstHearts(){
+  const symbols=['♡','♥','✦','🐾','✧'];
+  for(let i=0;i<18;i++){
+    setTimeout(()=>{
+      const el=document.createElement('div');
+      el.className='heart';
+      el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+      el.style.left=(10+Math.random()*80)+'vw';
+      el.style.bottom='10px';
+      el.style.animationDuration=(3+Math.random()*2)+'s';
+      document.body.appendChild(el);
+      setTimeout(()=>el.remove(),5500);
+    },i*100);
+  }
+}
+const song=document.getElementById('song');
+function toggleMusic(){
+  const btn=document.getElementById('musicBtn');
+  if(song.paused){
+    song.play().then(()=>btn.textContent='❚❚').catch(()=>{
+      alert('Pastikan fail song.mp3 ada dalam folder website.');
+    });
+  }else{song.pause();btn.textContent='▶'}
+}
+</script>
+</body>
+</html>
